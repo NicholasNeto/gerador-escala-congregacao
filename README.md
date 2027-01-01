@@ -35,6 +35,16 @@ Aplicação para organizar as escalas de quarta-feira e sábado, considerando a 
 
 Na primeira utilização, a lista de participantes estará vazia. Cadastre as pessoas ou restaure uma cópia JSON existente, conforme explicado abaixo.
 
+## Utilizar noutro computador
+
+1. Transfira o ficheiro JSON com os dados dos participantes por um meio privado. **O ficheiro não está incluído neste repositório.** Se tiver dados mais recentes na versão anterior, use **Guardar Cópia** nessa versão para obter uma cópia atualizada.
+2. No outro computador, instale o Node.js e siga os passos de [instalação e execução](#como-instalar-e-executar) acima para clonar e iniciar o projeto.
+3. Abra o endereço apresentado no terminal. Em **Irmãos**, selecione **Restaurar Cópia**, escolha o JSON recebido e confirme a importação.
+4. Trabalhe normalmente: as alterações aos participantes e horários ficam guardadas no navegador desse computador. Não é necessário importar o JSON novamente a cada utilização.
+5. Ao terminar, selecione **Guardar Cópia** e guarde o novo JSON num local privado. Repita regularmente: o ficheiro recebido não é atualizado automaticamente.
+
+Para voltar a utilizar a aplicação mais tarde, abra o terminal na pasta do projeto, execute `npm run dev` e aceda ao mesmo endereço no mesmo navegador. Restaurar uma cópia novamente substitui os dados atuais; faça primeiro uma cópia se precisar de os preservar.
+
 ## Funcionalidades
 
 ### Participantes e disponibilidades
