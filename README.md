@@ -4,9 +4,57 @@ Aplicação para organizar as escalas de quarta-feira e sábado, considerando a 
 
 > **Privacidade:** o repositório não contém uma lista de pessoas. Os participantes são cadastrados no navegador ou importados de uma cópia de segurança. Não publique dados reais neste repositório.
 
-## Como instalar e executar
+## Instalar e abrir no Windows
 
-É necessário ter [Node.js](https://nodejs.org/) instalado, com o npm. Recomenda-se Node.js 20.19 ou superior.
+### 1. Instalar o Node.js
+
+1. Aceda a [nodejs.org](https://nodejs.org/) e descarregue a versão **LTS para Windows**.
+2. Abra o instalador descarregado e siga os passos, mantendo as opções predefinidas. O npm é instalado juntamente com o Node.js.
+3. Ao terminar, feche e volte a abrir quaisquer janelas do terminal.
+
+### 2. Descarregar o programa
+
+1. Abra a [página do projeto no GitHub](https://github.com/NicholasNeto/gerador-escala-congregacao).
+2. Clique no botão verde **Code** e depois em **Download ZIP**.
+3. Na pasta **Transferências/Downloads**, clique com o botão direito no ficheiro ZIP, escolha **Extrair Tudo** e siga as instruções.
+4. Abra a pasta extraída até encontrar o ficheiro `package.json` (que pode aparecer como `package` no Windows) e a pasta `src`. Guarde essa pasta num local onde a possa encontrar novamente.
+
+### 3. Iniciar o programa pela primeira vez
+
+1. Na pasta onde está o ficheiro `package.json`, clique na barra de endereço do Explorador de Ficheiros.
+2. Escreva `cmd` e prima **Enter**. Abre-se uma janela preta do **Prompt de Comando** já na pasta correta.
+3. Na janela preta, escreva o comando abaixo e prima **Enter**. Aguarde até terminar; é necessária ligação à internet.
+
+   ```cmd
+   npm install
+   ```
+
+4. Depois, escreva o comando seguinte e prima **Enter**:
+
+   ```cmd
+   npm run dev
+   ```
+
+5. Abra o navegador e escreva o endereço apresentado na janela preta, por exemplo `http://localhost:5173`. Mantenha essa janela aberta enquanto utiliza o programa.
+6. Para parar o programa, volte à janela preta e prima **Ctrl+C**. Se for solicitada confirmação, siga a indicação apresentada.
+
+> Se aparecer que `node` ou `npm` não é reconhecido, confirme que instalou o Node.js e abra uma nova janela do Prompt de Comando. Se o endereço apresentado for diferente, use o indicado na janela.
+
+### 4. Importar os participantes
+
+Na primeira utilização, a lista está vazia. Receba o JSON dos participantes por um meio privado, selecione **Restaurar Cópia** na secção **Irmãos**, escolha o ficheiro e confirme. O ficheiro com dados pessoais **não está incluído no GitHub**.
+
+### Abrir novamente noutro dia
+
+1. Abra a pasta extraída onde está `package.json`.
+2. Clique na barra de endereço, escreva `cmd` e prima **Enter**.
+3. Escreva `npm run dev`, prima **Enter** e abra no **mesmo navegador** o **mesmo endereço** usado anteriormente.
+
+Não é necessário repetir `npm install` nem importar o JSON novamente, desde que os dados do navegador tenham sido preservados. Use **Guardar Cópia** regularmente para criar uma cópia JSON atualizada e guarde-a num local privado. O ficheiro importado não é atualizado automaticamente.
+
+## Instalar utilizando Git
+
+Em qualquer sistema, é também possível descarregar o projeto com Git. É necessário ter [Node.js](https://nodejs.org/) e npm instalados; recomenda-se Node.js 20.19 ou superior.
 
 1. Abra o terminal e confirme a instalação:
 
@@ -38,7 +86,7 @@ Na primeira utilização, a lista de participantes estará vazia. Cadastre as pe
 ## Utilizar noutro computador
 
 1. Transfira o ficheiro JSON com os dados dos participantes por um meio privado. **O ficheiro não está incluído neste repositório.** Se tiver dados mais recentes na versão anterior, use **Guardar Cópia** nessa versão para obter uma cópia atualizada.
-2. No outro computador, instale o Node.js e siga os passos de [instalação e execução](#como-instalar-e-executar) acima para clonar e iniciar o projeto.
+2. No outro computador, instale o Node.js e siga os passos para [Windows](#instalar-e-abrir-no-windows) ou para [instalar utilizando Git](#instalar-utilizando-git).
 3. Abra o endereço apresentado no terminal. Em **Irmãos**, selecione **Restaurar Cópia**, escolha o JSON recebido e confirme a importação.
 4. Trabalhe normalmente: as alterações aos participantes e horários ficam guardadas no navegador desse computador. Não é necessário importar o JSON novamente a cada utilização.
 5. Ao terminar, selecione **Guardar Cópia** e guarde o novo JSON num local privado. Repita regularmente: o ficheiro recebido não é atualizado automaticamente.
